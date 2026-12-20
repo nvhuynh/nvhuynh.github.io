@@ -1,0 +1,31 @@
+# Basic Information
+title: Nguyen Van Huynh
+position: Lecturer (Assistant Professor)
+affiliation: University of Liverpool
+affiliation_link: https://www.liverpool.ac.uk/
+email: huynhnv (at) liverpool.ac.uk
+
+# Search Engine Optimization (SEO)
+keywords: nguyen van huynh, cybersecurity, mobile computing, 6G, IoT, machine learning, quantum networking
+url: https://pcwww.liv.ac.uk/~huynhnv/
+baseurl:
+description: Nguyen Van Huynh is a Lecturer at the University of Liverpool. His research spans cybersecurity, mobile computing, 5G/6G, IoT, quantum technologies, and machine learning.
+
+# Links
+google_scholar: https://scholar.google.co.uk/citations?hl=en&user=MaZr_8wAAAAJ
+linkedin: https://www.linkedin.com/in/huynhnv1993/
+orcid: https://orcid.org/0000-0002-7696-0521
+university_page: https://www.liverpool.ac.uk/people/huynh-nguyen
+
+# Images 
+avatar: /assets/img/huynh-nguyen.webp
+
+# Footnotes
+footnote: Source code adapted from the minimal-light academic homepage template.
+footnote_link: https://github.com/yaoyao-liu/minimal-light
+
+# Development files excluded from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

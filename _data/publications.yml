@@ -1,0 +1,45 @@
+recent:
+  - citation: >-
+      Y. K. Tun, N. N. Ei, S. S. Hassan, C. Stefanovic, <strong>N. V. Huynh</strong>, M. Alsenwi, and C. S. Hong, "<a href="https://doi.org/10.1109/TVT.2026.3685686" target="_blank" rel="noopener">Joint Beamforming and Trajectory Optimization for Multi-UAV-Assisted Integrated Sensing and Communication Systems</a>," <em>IEEE Transactions on Vehicular Technology</em>, Early Access, pp. 1–6, 2026.
+  - citation: >-
+      B. Zhang, G. Zheng, and <strong>N. V. Huynh</strong>, "<a href="https://doi.org/10.1109/LWC.2024.3524330" target="_blank" rel="noopener">A Hybrid Quantum-Classical Autoencoder Framework for End-to-End Communication Systems</a>," <strong><em>IEEE Wireless Communications Letters</em></strong>, vol. 14, no. 3, pp. 806–810, Mar. 2025.
+  - citation: >-
+      B. Zhang, <strong>N. V. Huynh</strong>, D. T. Hoang, D. N. Nguyen, and Q.-V. Pham, "<a href="https://doi.org/10.1109/TCCN.2024.3485648" target="_blank" rel="noopener">DDPG-E2E: A Novel Policy Gradient Approach for End-to-End Communication Systems</a>," <strong><em>IEEE Transactions on Cognitive Communications and Networking</em></strong>, vol. 11, no. 3, pp. 1738–1751, Jun. 2025.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, J. Wang, H. Du, D. T. Hoang, D. Niyato, D. N. Nguyen, D. I. Kim, and K. B. Letaief, "<a href="https://arxiv.org/pdf/2312.05594.pdf" target="_blank" rel="noopener">Generative AI for Physical Layer Communications: A Survey</a>," <strong><em>IEEE Transactions on Cognitive Communications and Networking</em></strong>, vol. 10, no. 3, pp. 706–728, Jun. 2024.
+  - citation: >-
+      <strong>N. V. Huynh</strong> and G. Y. Li, "<a href="https://ieeexplore.ieee.org/document/9868088" target="_blank" rel="noopener">Transfer Learning for Signal Detection in Wireless Networks</a>," <strong><em>IEEE Wireless Communications Letters</em></strong>, vol. 11, no. 11, pp. 2325–2329, Nov. 2022.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. N. Nguyen, D. T. Hoang, T. X. Vu, E. Dutkiewicz, and S. Chatzinotas, "<a href="https://ieeexplore.ieee.org/document/9737032" target="_blank" rel="noopener">Defeating Super-Reactive Jammers With Deception Strategy: Modeling, Signal Detection, and Performance Analysis</a>," <strong>IEEE Transactions on Wireless Communications</strong>, vol. 21, no. 9, pp. 7374–7390, Sept. 2022.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. T. Hoang, D. N. Nguyen, and E. Dutkiewicz, "<a href="https://ieeexplore.ieee.org/document/9563062" target="_blank" rel="noopener">Joint Coding and Scheduling Optimization for Distributed Learning over Wireless Edge Networks</a>," <strong><em>IEEE Journal on Selected Areas in Communications</em></strong>, vol. 40, no. 2, pp. 484–498, Feb. 2022.
+
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. N. Nguyen, D. T. Hoang, and E. Dutkiewicz, "<a href="https://ieeexplore.ieee.org/document/9450837" target="_blank" rel="noopener">Optimal Beam Association for High Mobility mmWave Vehicular Networks: Lightweight Parallel Reinforcement Learning Approach</a>," <strong><em>IEEE Transactions on Communications</em></strong>, vol. 69, no. 9, pp. 5948–5961, Sept. 2021.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. T. Hoang, D. N. Nguyen, and E. Dutkiewicz, "<a href="https://ieeexplore.ieee.org/document/9432815" target="_blank" rel="noopener">DeepFake: Deep Dueling-based Deception Strategy to Defeat Reactive Jammers</a>," <strong><em>IEEE Transactions on Wireless Communications</em></strong>, vol. 20, no. 10, pp. 6898–6914, Oct. 2021.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. N. Nguyen, D. T. Hoang, and E. Dutkiewicz, "<a href="https://ieeexplore.ieee.org/document/8792369" target="_blank" rel="noopener">Jam Me If You Can: Defeating Jammer with Deep Dueling Neural Network Architecture and Ambient Backscattering Augmented Communications</a>," <strong><em>IEEE Journal on Selected Areas in Communications</em></strong>—Special Issue on Machine Learning in Wireless Communications, vol. 37, no. 11, pp. 2603–2620, Nov. 2019.
+
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. T. Hoang, D. N. Nguyen, E. Dutkiewicz, D. Niyato, and P. Wang, "<a href="https://ieeexplore.ieee.org/document/8703118" target="_blank" rel="noopener">Optimal and Low-Complexity Dynamic Spectrum Access for RF-Powered Ambient Backscatter System with Online Reinforcement Learning</a>," <strong><em>IEEE Transactions on Communications</em></strong>, vol. 67, no. 8, pp. 5736–5752, Aug. 2019.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. T. Hoang, D. Nguyen, and E. Dutkiewicz, "<a href="https://ieeexplore.ieee.org/document/8666109" target="_blank" rel="noopener">Optimal and Fast Real-Time Resource Slicing with Deep Dueling Neural Networks</a>," <strong><em>IEEE Journal on Selected Areas in Communications</em></strong>—Special Issue on Artificial Intelligence and Machine Learning for Networking and Communications, vol. 37, no. 6, pp. 1455–1470, Jun. 2019.
+  - citation: >-
+      <strong>N. V. Huynh</strong>, D. T. Hoang, X. Lu, D. Niyato, P. Wang, and D. I. Kim, "<a href="https://ieeexplore.ieee.org/document/8368232/" target="_blank" rel="noopener">Ambient Backscatter Communications: A Contemporary Survey</a>," <strong><em>IEEE Communications Surveys &amp; Tutorials</em></strong>, vol. 20, no. 4, pp. 2889–2922, Fourth Quarter 2018. <strong>(ESI Highly Cited Paper)</strong>
+
+books:
+  - title: "Deep Reinforcement Learning for Wireless Communications and Networking: Theory, Applications and Implementation"
+    authors: D. T. Hoang, N. V. Huynh, D. N. Nguyen, E. Hossain, and D. Niyato
+    publisher: Wiley, 2023
+    url: https://www.google.co.uk/books/edition/Deep_Reinforcement_Learning_for_Wireless/yWRgzwEACAAJ
+    order_url: https://www.amazon.com/Reinforcement-Learning-Wireless-Communications-Networking/dp/1119873673/
+    cover: /assets/img/books/deep-reinforcement-learning.jpg
+    alt: Cover of Deep Reinforcement Learning for Wireless Communications and Networking
+  - title: Ambient Backscatter Communication Networks
+    authors: D. T. Hoang, D. Niyato, D. I. Kim, N. V. Huynh, and S. Gong
+    publisher: Cambridge University Press, 2019
+    url: https://www.cambridge.org/core/books/ambient-backscatter-communication-networks/DD743285F27A7784B380E55D37E29264
+    order_url: https://www.amazon.com/Ambient-Backscatter-Communication-Networks-Hoang/dp/1108480861/
+    cover: /assets/img/books/ambient-backscatter.jpg
+    alt: Cover of Ambient Backscatter Communication Networks
