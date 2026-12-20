@@ -7,8 +7,8 @@ email: huynhnv (at) liverpool.ac.uk
 
 # Search Engine Optimization (SEO)
 keywords: nguyen van huynh, cybersecurity, mobile computing, 6G, IoT, machine learning, quantum networking
-url: https://pcwww.liv.ac.uk/~huynhnv/
-baseurl:
+url: https://nvhuynh.github.io
+baseurl: ""
 description: Nguyen Van Huynh is a Lecturer at the University of Liverpool. His research spans cybersecurity, mobile computing, 5G/6G, IoT, quantum technologies, and machine learning.
 
 # Links

@@ -14,10 +14,10 @@
     <meta property="og:image" content="{{ site.avatar | absolute_url }}">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
-    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   </head>
   <body id="top">
     <nav class="topnav" aria-label="Primary navigation">
@@ -35,7 +35,7 @@
 
     <div class="wrapper">
       <aside class="profile">
-        <img class="avatar" src="{{ site.avatar | remove_first: '/' }}" alt="Portrait of {{ site.title }}">
+        <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}">
         <h1>{{ site.title }}</h1>
         <p class="position">{{ site.position }}</p>
         <a class="affiliation" href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>

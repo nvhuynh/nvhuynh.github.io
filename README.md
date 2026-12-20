@@ -2,7 +2,7 @@
 
 A simple, single-page academic website built with Jekyll and hosted on GitHub Pages.
 
-**Website:** [huynh071.github.io/personal-homepage](https://huynh071.github.io/personal-homepage/)
+**Website:** [nvhuynh.github.io](https://nvhuynh.github.io/)
 
 ## Project structure
 
@@ -21,16 +21,18 @@ A simple, single-page academic website built with Jekyll and hosted on GitHub Pa
 
 Install Ruby and Bundler, then run:
 
-```powershell
+```sh
 bundle install
 bundle exec jekyll serve
 ```
 
-Open <http://localhost:4000/personal-homepage/>. To serve from the root path instead:
+Open <http://localhost:4000/>.
 
-```powershell
-bundle exec jekyll serve --baseurl ""
-```
+## Deploy
+
+GitHub Actions builds the site with Jekyll and deploys it to GitHub Pages after
+each push to `main`. The workflow can also be run manually from the Actions tab.
+In the repository's **Settings → Pages**, the build source is **GitHub Actions**.
 
 ## Update the site
 
