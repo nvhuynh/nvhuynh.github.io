@@ -52,7 +52,7 @@ In the repository's **Settings → Pages**, the build source is **GitHub Actions
   in each page highlights its current menu item.
 - Edit recent papers and authored books in `_data/publications.yml`.
 - Edit homepage news in `_includes/news.md` and contact details in `_includes/contact.md`.
-- Edit identity and profile links in `_config.yml`.
+- Edit identity, office address, and profile links in `_config.yml`.
 - Edit presentation in `assets/css/style.css`.
 
 `_site/` and `.jekyll-cache/` are generated locally and are intentionally not tracked.

@@ -36,6 +36,10 @@
     <div class="wrapper">
       <aside class="profile">
         <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}">
+        <address class="profile-office">
+          <strong>Office</strong><br>
+          {% for line in site.office_address %}{{ line | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+        </address>
         <h1><a class="profile-home" href="{{ '/' | relative_url }}?v={{ site.time | date: '%s' }}">{{ site.title }}</a></h1>
         <p class="position">{{ site.position }}</p>
         <a class="affiliation" href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>
@@ -83,6 +87,7 @@
       });
       {% if page.nav_key == 'about' %}
       const sectionPages = {
+        "contact": {{ '/contact/' | relative_url | jsonify }},
         {% for item in site.data.navigation %}{% unless item.key == 'about' %}
         {{ item.key | jsonify }}: {{ item.url | relative_url | jsonify }}{% unless forloop.last %},{% endunless %}
         {% endunless %}{% endfor %}

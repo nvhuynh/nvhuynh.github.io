@@ -131,6 +131,15 @@ a:hover { color: var(--teal); }
   object-fit: cover;
 }
 
+.profile-office {
+  margin: 16px 0 0;
+  color: var(--graphite);
+  font-size: 0.875rem;
+  font-style: normal;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
 .profile h1 {
   margin: 18px 0 3px;
   color: var(--blue);
@@ -390,6 +399,10 @@ strong { font-weight: 700; }
     padding-top: 30px;
     border-top: 1px solid var(--stone);
   }
+}
+
+@media (max-height: 44em) {
+  .profile { position: static; }
 }
 
 @media (max-width: 520px) {
