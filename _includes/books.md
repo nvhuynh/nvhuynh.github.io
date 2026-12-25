@@ -1,4 +1,4 @@
-<h3 class="subsection-title">Authored Books ({{ site.data.publications.books | size }})</h3>
+<h2 id="books">Authored Books ({{ site.data.publications.books | size }})</h2>
 
 <div class="book-list">
 {% for book in site.data.publications.books %}
