@@ -1,6 +1,6 @@
 # Huynh Nguyen — Academic Homepage
 
-A simple, single-page academic website built with Jekyll and hosted on GitHub Pages.
+A simple academic website built with Jekyll and hosted on GitHub Pages.
 
 **Website:** [nvhuynh.github.io](https://nvhuynh.github.io/)
 
@@ -8,10 +8,20 @@ A simple, single-page academic website built with Jekyll and hosted on GitHub Pa
 
 ```text
 .
-├── index.md                  # All homepage content
+├── index.md                 # About introduction on the homepage
+├── news.md                  # Recent news page
+├── education.md             # Education page
+├── experience.md            # Academic experience page
+├── publications.md          # Selected publications and books page
+├── group.md                 # Research group page
+├── teaching.md              # Teaching page
+├── funding.md               # Research funding page
+├── service.md               # Professional service page
+├── contact.md               # Contact page
 ├── 404.html                 # Custom not-found page
 ├── _config.yml              # Identity, URLs, and profile links
 ├── _data/publications.yml   # Selected papers and authored books
+├── _data/navigation.yml     # Shared page navigation
 ├── _includes/               # Navigation, news, and contact details
 ├── _layouts/homepage.html   # Shared page template
 └── assets/                  # One stylesheet, portrait, and favicon
@@ -36,7 +46,10 @@ In the repository's **Settings → Pages**, the build source is **GitHub Actions
 
 ## Update the site
 
-- Edit general content in `index.md`.
+- Edit the About introduction in `index.md` and each section in its own Markdown file.
+- Each section declares its public URL with `permalink` in its front matter.
+- Edit menu labels and links in `_data/navigation.yml`. The matching `nav_key`
+  in each page highlights its current menu item.
 - Edit recent papers and authored books in `_data/publications.yml`.
 - Edit news or contact details in `_includes/`.
 - Edit identity and profile links in `_config.yml`.

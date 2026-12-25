@@ -36,7 +36,7 @@
     <div class="wrapper">
       <aside class="profile">
         <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}">
-        <h1>{{ site.title }}</h1>
+        <h1><a class="profile-home" href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
         <p class="position">{{ site.position }}</p>
         <a class="affiliation" href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>
         <p class="profile-email">{{ site.email }}</p>
@@ -73,6 +73,29 @@
           menuButton.querySelector('i').className = 'fa-solid fa-bars';
         }
       });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && siteNav.classList.contains('open')) {
+          siteNav.classList.remove('open');
+          menuButton.setAttribute('aria-expanded', 'false');
+          menuButton.querySelector('i').className = 'fa-solid fa-bars';
+          menuButton.focus();
+        }
+      });
+      {% if page.nav_key == 'about' %}
+      const sectionPages = {
+        {% for item in site.data.navigation %}{% unless item.key == 'about' %}
+        {{ item.key | jsonify }}: {{ item.url | relative_url | jsonify }}{% unless forloop.last %},{% endunless %}
+        {% endunless %}{% endfor %}
+      };
+      function openSectionPage() {
+        const section = window.location.hash.slice(1);
+        if (Object.prototype.hasOwnProperty.call(sectionPages, section)) {
+          window.location.replace(sectionPages[section] + window.location.search + window.location.hash);
+        }
+      }
+      openSectionPage();
+      window.addEventListener('hashchange', openSectionPage);
+      {% endif %}
     </script>
   </body>
 </html>

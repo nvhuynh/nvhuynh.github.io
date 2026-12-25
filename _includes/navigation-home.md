@@ -1,9 +1,3 @@
-<a href="{{ '/' | relative_url }}#about">About</a>
-<a href="{{ '/' | relative_url }}#education">Education</a>
-<a href="{{ '/' | relative_url }}#experience">Experience</a>
-<a href="{{ '/' | relative_url }}#publications">Publications</a>
-<a href="{{ '/' | relative_url }}#group">Group</a>
-<a href="{{ '/' | relative_url }}#teaching">Teaching</a>
-<a href="{{ '/' | relative_url }}#funding">Funding</a>
-<a href="{{ '/' | relative_url }}#service">Service</a>
-<a href="{{ '/' | relative_url }}#contact">Contact</a>
+{% for item in site.data.navigation %}
+<a href="{{ item.url | relative_url }}"{% if page.nav_key == item.key %} aria-current="page"{% endif %}>{{ item.title }}</a>
+{% endfor %}
