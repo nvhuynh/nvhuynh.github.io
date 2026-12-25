@@ -9,7 +9,7 @@ A simple academic website built with Jekyll and hosted on GitHub Pages.
 ```text
 .
 ├── index.md                 # About introduction and Recent News on the homepage
-├── news.md                  # Redirects old news links to the homepage
+├── news.html                # Redirects old news links to the homepage
 ├── education.md             # Education page
 ├── experience.md            # Academic experience page
 ├── publications.md          # Selected publications and books page
