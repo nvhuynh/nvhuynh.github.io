@@ -5,11 +5,11 @@ permalink: /publications/
 nav_key: publications
 ---
 
+<p class="callout">For a full and up-to-date list of my publications, please see <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener">my Google Scholar profile</a>.</p>
+
 {% include books.md %}
 
 <h2 id="publications">Selected Publications</h2>
-
-<p>A selection of my publications is listed below. Please see <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener">my Google Scholar profile</a> for the complete and most up-to-date list.</p>
 
 <ol class="citation-list">
 {% for item in site.data.publications.recent %}
