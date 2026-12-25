@@ -1,9 +1,6 @@
 - key: about
   title: About
   url: /
-- key: news
-  title: News
-  url: /news/
 - key: education
   title: Education
   url: /education/

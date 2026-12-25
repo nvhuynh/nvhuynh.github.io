@@ -8,8 +8,8 @@ A simple academic website built with Jekyll and hosted on GitHub Pages.
 
 ```text
 .
-├── index.md                 # About introduction on the homepage
-├── news.md                  # Recent news page
+├── index.md                 # About introduction and Recent News on the homepage
+├── news.md                  # Redirects old news links to the homepage
 ├── education.md             # Education page
 ├── experience.md            # Academic experience page
 ├── publications.md          # Selected publications and books page
@@ -51,7 +51,7 @@ In the repository's **Settings → Pages**, the build source is **GitHub Actions
 - Edit menu labels and links in `_data/navigation.yml`. The matching `nav_key`
   in each page highlights its current menu item.
 - Edit recent papers and authored books in `_data/publications.yml`.
-- Edit news or contact details in `_includes/`.
+- Edit homepage news in `_includes/news.md` and contact details in `_includes/contact.md`.
 - Edit identity and profile links in `_config.yml`.
 - Edit presentation in `assets/css/style.css`.
 

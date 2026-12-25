@@ -13,3 +13,5 @@ My research spans **cybersecurity**, **mobile computing**, **5G/6G networks**, t
 Before joining Liverpool, I was a Lecturer at Edinburgh Napier University and a Postdoctoral Research Associate at Imperial College London. I received my PhD in Electrical and Data Engineering from the University of Technology Sydney in 2022.
 
 <div class="callout"><strong>Prospective researchers:</strong> I welcome enquiries from prospective PhD students, postdoctoral researchers, and visiting students. Please email me with your CV if you are interested in joining the group.</div>
+
+{% include news.md %}
