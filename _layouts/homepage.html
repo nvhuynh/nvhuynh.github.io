@@ -36,14 +36,13 @@
     <div class="wrapper">
       <aside class="profile">
         <img class="avatar" src="{{ site.avatar | relative_url }}" alt="Portrait of {{ site.title }}">
-        <address class="profile-office">
-          <strong>Office</strong><br>
-          {% for line in site.office_address %}{{ line | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
-        </address>
         <h1><a class="profile-home" href="{{ '/' | relative_url }}?v={{ site.time | date: '%s' }}">{{ site.title }}</a></h1>
         <p class="position">{{ site.position }}</p>
         <a class="affiliation" href="{{ site.affiliation_link }}">{{ site.affiliation }}</a>
         <p class="profile-email">{{ site.email }}</p>
+        <address class="profile-office" aria-label="Office address">
+          {% for line in site.office_address %}{{ line | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+        </address>
         <div class="social-links" aria-label="Academic profiles">
           <a href="{{ site.google_scholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
           <a href="{{ site.linkedin }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>

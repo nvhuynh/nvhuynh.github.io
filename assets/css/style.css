@@ -131,15 +131,6 @@ a:hover { color: var(--teal); }
   object-fit: cover;
 }
 
-.profile-office {
-  margin: 16px 0 0;
-  color: var(--graphite);
-  font-size: 0.875rem;
-  font-style: normal;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
-}
-
 .profile h1 {
   margin: 18px 0 3px;
   color: var(--blue);
@@ -162,10 +153,13 @@ a:hover { color: var(--teal); }
 
 .affiliation { font-size: 0.95em; }
 
-.profile-email {
-  margin-top: 5px;
+.profile-email,
+.profile-office {
+  margin: 5px 0 0;
   color: var(--grey);
   font-size: 0.875rem;
+  font-style: normal;
+  overflow-wrap: anywhere;
 }
 
 .social-links {
